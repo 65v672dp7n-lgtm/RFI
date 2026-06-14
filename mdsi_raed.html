@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MDSI - Ministry of Defense & Strategic Intelligence of Raed</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#f5f7fb;
+    color:#1c1c1c;
+}
+
+header{
+    background:#0b1f3a;
+    color:white;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:18px;
+    margin:0;
+    letter-spacing:0.5px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:14px;
+    opacity:0.9;
+}
+
+nav a:hover{
+    opacity:1;
+    text-decoration:underline;
+}
+
+.hero{
+    background:linear-gradient(rgba(11,31,58,0.9), rgba(11,31,58,0.7)),
+    url('https://images.unsplash.com/photo-1581091870622-1e7f7c3d8a1d?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    padding:90px 40px;
+}
+
+.hero h2{
+    font-size:36px;
+    margin:0 0 10px;
+}
+
+.hero p{
+    max-width:600px;
+    opacity:0.9;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h3{
+    margin-top:0;
+    color:#0b1f3a;
+}
+
+button{
+    background:#0b1f3a;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#122b52;
+}
+
+footer{
+    background:#0b1f3a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ministry of Defense & Strategic Intelligence of Raed</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">News</a>
+        <a href="#">Leadership</a>
+        <a href="#">Defense</a>
+        <a href="#">Careers</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Protecting the Nation. Securing the Future.</h2>
+    <p>The Ministry of Defense & Strategic Intelligence of Raed (MDSI) oversees national defense, intelligence coordination, cybersecurity operations, and international security cooperation.</p>
+</section>
+
+<div class="container">
+
+<h2>Key Directorates</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Strategic Intelligence Directorate</h3>
+<p>Provides national intelligence assessments and threat analysis.</p>
+</div>
+
+<div class="card">
+<h3>Cyber Defense Agency</h3>
+<p>Protecting critical infrastructure and digital national assets.</p>
+</div>
+
+<div class="card">
+<h3>Foreign Intelligence Division</h3>
+<p>Overseas intelligence gathering and geopolitical analysis.</p>
+</div>
+
+</div>
+
+<h2 style="margin-top:40px;">AEGIS Special Recruitment</h2>
+
+<div class="card">
+<h3>AEGIS - Advanced Expeditionary Group for Intelligence & Security</h3>
+<p>Elite unit handling intelligence, cyber operations, and strategic missions.</p>
+
+<ul>
+<li>Cyber Intelligence</li>
+<li>Field Operations</li>
+<li>Strategic Analysis</li>
+<li>Counterintelligence</li>
+</ul>
+
+<button onclick="alert('Application received. You will be contacted if selected.')">
+Apply to AEGIS
+</button>
+</div>
+
+</div>
+
+<footer>
+Official Government Portal — MDSI
+</footer>
+
+</body>
+</html>
